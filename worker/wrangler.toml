@@ -8,6 +8,6 @@ ALLOWED_ORIGIN = "https://robertogs360.github.io"
 
 [[kv_namespaces]]
 binding = "LISTS"
-id = "local-dev" # se rellena con: npx wrangler kv namespace create LISTS
+id = "4d64a85ccf524300a98a9a358a9c9a54"
 
 # FAMILY_JSON es un secreto: lo genera scripts/sorteo.mjs y se sube con wrangler secret put
