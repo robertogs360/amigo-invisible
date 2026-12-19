@@ -1,0 +1,13 @@
+name = "amigo-invisible-reyes"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Origen permitido (la web de GitHub Pages). Para probar en local: .dev.vars puede poner ALLOWED_ORIGIN="*"
+[vars]
+ALLOWED_ORIGIN = "https://robertogs360.github.io"
+
+[[kv_namespaces]]
+binding = "LISTS"
+id = "local-dev" # se rellena con: npx wrangler kv namespace create LISTS
+
+# FAMILY_JSON es un secreto: lo genera scripts/sorteo.mjs y se sube con wrangler secret put

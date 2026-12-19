@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amigo Invisible de Reyes · Familia García Sánchez ♥ Díez Sánchez</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👑</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <div class="stars"></div>
+    <div class="comet">
+      <svg viewBox="0 0 200 80"><defs><linearGradient id="tail" x1="0" x2="1"><stop offset="0" stop-color="#fff3c4" stop-opacity="0"/><stop offset="1" stop-color="#ffe08a"/></linearGradient></defs><path d="M0 70 Q90 50 170 36 L172 44 Q90 58 0 70Z" fill="url(#tail)"/><path d="M172 22 l5 13 14 1 -11 9 4 14 -12 -8 -12 8 4 -14 -11 -9 14 -1z" fill="#ffd95a" stroke="#fff6d0" stroke-width="2" stroke-linejoin="round"/></svg>
+    </div>
+    <div class="snow"></div>
+  </div>
+
+  <!-- ===== LOGIN ===== -->
+  <main id="login-view" class="view" hidden>
+    <header class="hero">
+      <p class="family">La Familia García Sánchez <span class="heart">♥</span> Díez Sánchez</p>
+      <h1>Amigo Invisible<br><span>de Reyes</span></h1>
+    </header>
+    <div class="kings" data-kings></div>
+    <form id="login-form" class="card login-card" autocomplete="on">
+      <h2>✉️ Entra en el palacio</h2>
+      <label>Usuario
+        <input name="user" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="Ej. RobertoHijo" required>
+      </label>
+      <label>Contraseña
+        <input name="password" type="password" autocomplete="current-password" autocapitalize="none" placeholder="8 letras y números" required>
+      </label>
+      <button class="btn" type="submit">Entrar ✨</button>
+      <p class="error" id="login-error" role="alert"></p>
+      <p class="hint">Te hemos mandado tu usuario y contraseña por correo.</p>
+    </form>
+  </main>
+
+  <!-- ===== APP ===== -->
+  <main id="app-view" class="view" hidden>
+    <nav class="topbar">
+      <span class="hello">¡Hola, <b id="me-name"></b>! 👋</span>
+      <button class="link-btn" id="logout">Salir</button>
+    </nav>
+
+    <p class="test-banner" id="test-banner" hidden>🧪 Modo prueba: sorteo de mentirijilla con un participante inventado. El sorteo de verdad llegará pronto.</p>
+
+    <section class="card reveal" id="reveal">
+      <div class="reveal-kings" data-kings></div>
+      <p class="reveal-lead">Los Reyes Magos te han encargado hacerle un regalo a…</p>
+      <div class="gift-wrap">
+        <div class="gift" aria-hidden="true">
+          <div class="lid"><span class="bow"></span></div>
+          <div class="box"></div>
+        </div>
+        <h2 class="target-name" id="target-name"></h2>
+      </div>
+      <p class="reveal-foot">🤫 ¡Es secreto! No se lo digas a nadie.</p>
+    </section>
+
+    <section class="card letter">
+      <h2 class="section-title">📜 La carta de <span id="target-name-2"></span></h2>
+      <p class="muted">Ideas que le gustaría recibir:</p>
+      <ul class="wishlist" id="target-list"></ul>
+      <p class="muted small" id="target-updated"></p>
+    </section>
+
+    <section class="card letter mine">
+      <h2 class="section-title">✍️ Tu carta a los Reyes</h2>
+      <p class="muted">Escribe una idea por línea. Puedes pegar enlaces de tiendas y aparecerán con su nombre. Tu amigo invisible la verá (pero no sabrás quién es 😉).</p>
+      <textarea id="my-text" rows="8" placeholder="Unos calcetines calentitos&#10;Un libro de cocina&#10;https://www.amazon.es/..."></textarea>
+      <div class="save-row">
+        <button class="btn" id="save">Enviar a los Reyes 🐪</button>
+        <span class="status" id="save-status"></span>
+      </div>
+      <h3 class="preview-title">Así la verá tu amigo invisible:</h3>
+      <ul class="wishlist" id="my-list"></ul>
+    </section>
+
+    <footer class="foot">Hecho con ♥ para la Familia García Sánchez ♥ Díez Sánchez · Reyes 2027</footer>
+  </main>
+
+  <div class="loading" id="loading">⭐</div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
